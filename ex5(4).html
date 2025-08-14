@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cake Order Bill Calculator</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+    <h2>🍰 Cake Order</h2>
+
+    <label for="cake">Select Cake Type:</label>
+    <select id="cake">
+        <option value="500" data-img="download.jpg">Chocolate - ₹500</option>
+        <option value="450" data-img="download (1).jpg">Vanilla - ₹450</option>
+        <option value="550" data-img="download (2).jpg">Red Velvet - ₹550</option>
+        <option value="600" data-img="download (3).jpg">Black Forest - ₹600</option>
+    </select>
+
+    <div class="cake-image">
+        <img id="cakePreview" src="download.jpg".jp alt="Cake">
+    </div>
+
+    <label for="quantity">Quantity:</label>
+    <input type="number" id="quantity" min="1" value="1">
+
+    <label>Extra Toppings:</label>
+    <input type="checkbox" value="50"> Nuts (+₹50)<br>
+    <input type="checkbox" value="40"> Choco Chips (+₹40)<br>
+    <input type="checkbox" value="30"> Extra Cream (+₹30)
+
+    <button id="calculateBtn">Calculate Bill</button>
+
+    <div class="result" id="result"></div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
